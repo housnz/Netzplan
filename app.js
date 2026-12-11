@@ -335,7 +335,7 @@ function skizze(sk) {
   }
   for (const [, x, y] of art("k")) o += `<path d="M${X(x)},${(+Y(y) - 7).toFixed(1)} l6,11 h-12 z" fill="#f97316"/>`;
   for (const [, x, y, lab] of art("p")) {
-    const r = ROLLE[lab] || ROLLE.X; rollen.add(ROLLE[lab] ? lab : "X");
+    const r = ROLLE[lab] || ROLLE.X; if (!/^\d$/.test(lab)) rollen.add(ROLLE[lab] ? lab : "X");
     o += lab === "T" ? `<rect x="${(+X(x) - 12).toFixed(1)}" y="${(+Y(y) - 12).toFixed(1)}" width="24" height="24" rx="5" fill="${r[0]}"/>`
       : `<circle cx="${X(x)}" cy="${Y(y)}" r="12" fill="${r[0]}"/>`;
     o += `<text x="${X(x)}" y="${(+Y(y) + 4).toFixed(1)}" font-size="11" font-weight="700" fill="#fff" text-anchor="middle">${esc(lab)}</text>`;

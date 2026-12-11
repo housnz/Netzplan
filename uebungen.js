@@ -1254,7 +1254,7 @@ const UEBUNGEN = [
     "Trainer spielt den Ball auf den Zuspieler, der ihn hoch in die Feldmitte abwehrt.",
     "Libero (oder Aussen aus dem Hinterfeld) ruft „Ich!“ und stellt hoch auf Position 4 oder ins Hinterfeld.",
     "Der Angreifer schlägt. 6 Bälle, dann wechseln die Rollen.",
-    "Regel: Spielt der Libero mit den Fingern aus der Vorderzone (vor der 3-m-Linie), darf der Ball nicht über Netzhöhe angegriffen werden. Vorne also im Bagger stellen, oder hinter der Linie mit den Fingern."
+    "Regel: Spielt der Libero mit den Fingern aus der Vorderzone (vor der 3-m-Linie), darf der Ball nicht angegriffen werden, wenn er beim Schlag ganz über der Netzkante ist (FIVB-Regel 19.3.1.4). Vorne also im Bagger stellen, oder hinter der Linie mit den Fingern."
   ],
   punkte: [
     "Laut rufen, sobald klar ist: Der Zuspieler hat den ersten Ball.",
@@ -1572,6 +1572,482 @@ const UEBUNGEN = [
     ["a", "zsp", 4.7, 8.4, 6.6, 13.6, -0.6], ["a", "zsp", 6.6, 14, 1.4, 11.6, -0.6],
     ["t", 4.5, 11.6, "Namen rufen"]
   ]}
+},
+// ---------------- PAKET 4 (11.12.2026) ----------------
+{
+  id: "netzball", t: "Netzball: werfen und fangen", p: "hk", int: 2, min: [6, 10], sp: [6, 16], n: 1,
+  th: ["spass", "abwehr"],
+  kurz: "Volleyball mit Fangen und Werfen: Wer den Ball fängt, spielt ihn mit einem Wurf weiter. Drei Kontakte pro Seite.",
+  ziel: "Puls hoch, Laufwege und Raumaufteilung wie im Spiel, ohne technische Fehler.",
+  ablauf: [
+    "Zwei Teams, je 3 bis 6 Spieler, normales Feld.",
+    "Der Ball wird gefangen und mit beiden Händen über dem Kopf weitergeworfen, wie beim Zuspiel.",
+    "Drei Kontakte pro Seite, der dritte Wurf geht über das Netz. Mit dem Ball in der Hand nicht laufen.",
+    "Runde 2: Der zweite Kontakt muss ein oberes Zuspiel sein, Runde 3: Angriff mit Schlag statt Wurf."
+  ],
+  punkte: [
+    "Ball über der Stirn fangen, wie beim oberen Zuspiel.",
+    "Nach jedem Wurf sofort wieder bereit stehen.",
+    "Freie Stellen im gegnerischen Feld suchen."
+  ],
+  fehler: [
+    ["Alle stehen und schauen.", "Wer den Ball nicht hat, bewegt sich in eine Anspielposition."]
+  ],
+  leichter: "Kleineres Feld.",
+  schwerer: "Gefangen wird nur noch mit einer Hand.",
+  material: "1 bis 2 Bälle.",
+  coach: "Nach jeder Runde eine Regel dazu, damit es zum Volleyball wird.",
+  sk: { v: [-0.5, 18.6], el: [
+    ["p", 1.8, 4, "X"], ["p", 7.2, 4, "X"], ["p", 4.5, 7, "X"],
+    ["p", 2, 14.5, "X"], ["p", 7, 14.5, "X"], ["p", 4.8, 11, "X"],
+    ["a", "wurf", 2.2, 14.2, 4.5, 11.5, -0.4], ["a", "wurf", 5, 10.6, 6.6, 3.6, 0.5],
+    ["t", 6.6, 12.2, "fangen, werfen"]
+  ]}
+},
+{
+  id: "lauf-abc", t: "Lauf-ABC an der Seitenlinie", p: "hk", int: 2, min: [5, 8], sp: [2, 20], n: 0,
+  th: ["athletik", "koerper"],
+  kurz: "Laufübungen über die Feldlänge: Fussgelenk, Knie, Sidesteps und kurze Sprints.",
+  ziel: "Puls hoch, Füsse schnell, Gelenke vorbereiten.",
+  ablauf: [
+    "Alle stehen an der Grundlinie, jede Übung bis zur gegenüberliegenden Grundlinie, zurück locker joggen.",
+    "In Wellen starten, 3 bis 4 Spieler nebeneinander."
+  ],
+  st: [
+    ["Fussgelenksarbeit", "1 Länge", "Kurze, schnelle Schritte, Fersen berühren den Boden kaum."],
+    ["Kniehebelauf", "1 Länge", "Knie bis Hüfthöhe, Oberkörper aufrecht, Arme mitnehmen."],
+    ["Anfersen", "1 Länge", "Fersen zum Gesäss, kleine Schritte."],
+    ["Sidesteps tief", "1 Länge", "Gesicht zum Netz, Hüfte tief, Füsse kreuzen nicht."],
+    ["Kreuzschritt", "1 Länge", "Seitwärts mit Kreuzen vorne und hinten, Hüfte dreht mit."],
+    ["Steigerungslauf", "2 Längen", "Langsam beginnen, auf den letzten 5 m schnell."]
+  ],
+  punkte: [
+    "Auf den Fussballen laufen.",
+    "Arme arbeiten mit.",
+    "Erst sauber, dann schnell."
+  ],
+  fehler: [
+    ["Alles wird zu schnell und unsauber.", "Lieber langsamer und dafür sauber."]
+  ],
+  leichter: "Halbe Länge.",
+  schwerer: "Am Ende jeder Länge ein Blocksprung oder ein Sprint zurück.",
+  material: "Keines.",
+  coach: "In Wellen starten, nicht alle gleichzeitig."
+},
+{
+  id: "partner-stabi", t: "Partner-Stabi mit Ball", p: "mobi", int: 2, min: [8, 10], sp: [2, 20], n: 0,
+  th: ["koerper", "athletik"],
+  kurz: "6 Übungen zu zweit mit einem Ball: Rumpf und Schultern unter Spannung.",
+  ziel: "Rumpf und Schultern stabil machen, mit Ball und etwas Wettkampf.",
+  ablauf: [
+    "Paare mit einem Ball. Pro Übung 30 bis 40 s, dann 15 s Pause.",
+    "Einer zählt die Zeit für alle."
+  ],
+  st: [
+    ["Stütz mit Ballübergabe", "40 s", "Beide im Liegestütz gegenüber, Ball mit einer Hand übergeben, Hüfte bleibt ruhig."],
+    ["Seitstütz und Ball werfen", "30 s pro Seite", "Im Seitstütz den Ball mit dem oberen Arm hin und her werfen."],
+    ["Sit-up mit Wurf", "40 s", "Beim Hochkommen den Ball zum Partner werfen, er wirft zurück."],
+    ["Rückenlage Ball über Kopf", "40 s", "Ball mit gestreckten Armen über dem Kopf halten, Beine und Arme leicht anheben."],
+    ["Bauchlage Ball werfen", "30 s", "Auf dem Bauch, Oberkörper leicht angehoben, Ball beidhändig zum Partner werfen."],
+    ["Kniestand Wurf und Fangen", "30 s", "Im Kniestand, Ball seitlich werfen, Rumpf stabil."]
+  ],
+  punkte: [
+    "Rumpf fest, Hüfte bleibt in einer Linie.",
+    "Ruhig weiteratmen.",
+    "Lieber kürzer und sauber als lange und durchhängend."
+  ],
+  fehler: [
+    ["Hüfte hängt im Stütz durch.", "Gesäss anspannen oder auf den Knien stützen."]
+  ],
+  leichter: "Stütz auf den Knien, kürzere Zeit.",
+  schwerer: "Medizinball statt Volleyball, 50 s.",
+  material: "1 Ball pro Paar, Matten.",
+  coach: "Einer zählt die Zeit, alle arbeiten gleichzeitig."
+},
+{
+  id: "anlauf-rhythmus", t: "Angriffsanlauf ohne Ball", p: "spez", int: 2, min: [6, 10], sp: [2, 16], n: 1,
+  th: ["angriff", "athletik"],
+  kurz: "Anlauf von der 3-m-Linie im richtigen Rhythmus, erst ohne Ball, dann mit Wurf.",
+  ziel: "Sauberer, schneller Anlauf und hoher Absprung, bevor geschlagen wird.",
+  ablauf: [
+    "Alle stehen hinter der 3-m-Linie auf Position 4.",
+    "Rechtshänder: links, rechts, links. Der erste Schritt klein, der zweite lang, der dritte schliesst. Linkshänder umgekehrt.",
+    "Beide Arme schwingen beim langen Schritt weit nach hinten und beim Absprung nach oben.",
+    "5 Anläufe ohne Ball, dann 5 mit einem Ball, der hoch über das Netz geworfen wird."
+  ],
+  punkte: [
+    "Der letzte lange Schritt bringt die Geschwindigkeit.",
+    "Absprung beidbeinig, Füsse leicht nach rechts gedreht (Rechtshänder).",
+    "Nach oben springen, nicht ins Netz."
+  ],
+  fehler: [
+    ["Anlauf mit vielen kleinen Schritten.", "Laut mitzählen: klein, lang, zu."],
+    ["Arme hängen beim Absprung.", "Arme weit nach hinten schwingen, dann beide nach oben."]
+  ],
+  leichter: "Nur die letzten zwei Schritte.",
+  schwerer: "Anlauf auf Position 2 und aus der Mitte, mit Wechsel des Winkels.",
+  material: "Ein paar Bälle.",
+  coach: "Laut mitzählen lassen: klein, lang, zu.",
+  sk: { v: [5.5, 13.8], el: [
+    ["l", 0, 12, 9, 12],
+    ["p", 1.2, 12.8, "A"], ["a", "lauf", 1.4, 12.4, 2, 11.6], ["a", "lauf", 2, 11.6, 2.6, 10], ["a", "lauf", 2.6, 10, 2.8, 9.6],
+    ["t", 3.8, 11.8, "1 klein (links)"], ["t", 4.3, 10.8, "2 lang (rechts)"], ["t", 4, 9.9, "3 zu (links)"],
+    ["a", "ang", 2.8, 9.4, 4.8, 6.6]
+  ]}
+},
+{
+  id: "aufschlag-partner", t: "Aufschlag zu zweit über das Netz", p: "spez", int: 1, min: [8, 12], sp: [2, 20], n: 1,
+  th: ["aufschlag", "annahme"],
+  kurz: "Paare schlagen sich über das Netz auf. Start nah am Netz, nach 3 guten Aufschlägen einen Schritt zurück.",
+  ziel: "Aufschlag aufwärmen, Ballwurf und Treffpunkt finden, gleichzeitig Annahme einspielen.",
+  ablauf: [
+    "Paare stehen sich über das Netz gegenüber, jeder etwa 4 m vom Netz.",
+    "Aufschlag zum Partner, der nimmt im Bagger an und fängt den Ball.",
+    "Nach 3 guten Aufschlägen geht der Aufschläger einen grossen Schritt zurück, bis zur Grundlinie.",
+    "Wer an der Grundlinie ist, schlägt auf Zonen."
+  ],
+  punkte: [
+    "Ballwurf immer gleich, vor der Schlagschulter.",
+    "Arm schnell und gestreckt, fester Handballen.",
+    "Annehmer: Plattform zum Partner drehen."
+  ],
+  fehler: [
+    ["Gleich von der Grundlinie mit voller Kraft.", "Nah beginnen, erst Gefühl, dann Kraft."]
+  ],
+  leichter: "Länger nah am Netz bleiben.",
+  schwerer: "Nach jedem Fehler einen Schritt nach vorne.",
+  material: "1 Ball pro Paar.",
+  coach: "Erst Gefühl, dann Kraft. Erst nach 3 guten Aufschlägen zurück.",
+  sk: { v: [1, 18.4], el: [
+    ["p", 2, 13, "S"], ["p", 2, 5, "X"], ["a", "auf", 2, 12.5, 2, 5.5, -0.5], ["a", "lauf", 1.2, 13.4, 1.2, 17.4],
+    ["t", 3.5, 15.6, "zurück bis"], ["t", 3.5, 16.1, "zur Grundlinie"],
+    ["p", 6.5, 13, "S"], ["p", 6.5, 5, "X"], ["a", "auf", 6.5, 12.5, 6.5, 5.5, 0.5]
+  ]}
+},
+{
+  id: "annahme-hart", t: "Annahme gegen harte Bälle", p: "vorb", int: 2, min: [10, 15], sp: [3, 10], n: 1,
+  th: ["annahme", "sideout"],
+  kurz: "Trainer schlägt von der anderen Seite hart wie ein Sprungaufschlag, 2 bis 3 Annehmer bringen den Ball ins Ziel.",
+  ziel: "Harte Aufschläge kontrolliert annehmen, damit der Sideout auch gegen starke Aufschläger klappt.",
+  ablauf: [
+    "Trainer steht auf einem Kasten oder Stuhl in der Feldmitte der Gegnerseite und schlägt hart.",
+    "2 bis 3 Annehmer, ein Fänger in der Zielzone.",
+    "Erst auf den Körper, dann seitlich und vor die Füsse.",
+    "Wertung 0 bis 3, 10 Bälle pro Gruppe."
+  ],
+  wertung: [
+    ["3", "Ball im Ziel, alle Angriffsmöglichkeiten."],
+    ["2", "Zuspieler muss 1 bis 2 Schritte gehen."],
+    ["1", "Nur noch hoher Ball möglich."],
+    ["0", "Fehler oder direkt zurück."]
+  ],
+  punkte: [
+    "Weiter hinten stehen als bei Flatteraufschlägen.",
+    "Arme nicht schwingen: Plattform hinhalten, Beine fangen den Ball ab.",
+    "Lieber hoch in die Feldmitte als zu nah ans Netz."
+  ],
+  fehler: [
+    ["Ball springt hart von den Armen weg.", "Arme ruhig halten, Schultern leicht nach vorne, Knie federn."],
+    ["Annehmer weichen dem Ball aus.", "Vorher abmachen, wer den Ball auf den Körper nimmt."]
+  ],
+  leichter: "Trainer schlägt aus mehr Entfernung.",
+  schwerer: "Echte Sprungaufschläge der besten Aufschläger.",
+  material: "Kasten oder Stuhl, Ballwagen.",
+  coach: "Bei harten Bällen gilt: hoch in die Mitte reicht.",
+  sk: { v: [1.5, 18.4], el: [
+    ["z", 5, 9.2, 2, 1.4, "Ziel"],
+    ["p", 4.5, 4, "T"], ["p", 2, 15, "A"], ["p", 4.5, 15.5, "L"], ["p", 7, 15, "A"], ["p", 6, 9.9, "F"],
+    ["a", "ang", 4.5, 4.5, 4.4, 15, -0.2], ["a", "pass", 4.6, 15, 5.8, 10.4, 0.4]
+  ]}
+},
+{
+  id: "ueberkopf-annahme", t: "Annahme mit oberem Zuspiel", p: "vorb", int: 1, min: [8, 12], sp: [3, 10], n: 1,
+  th: ["annahme", "zuspiel"],
+  kurz: "Hohe Flatteraufschläge mit den Fingern annehmen statt im Bagger.",
+  ziel: "Hohe, nicht ganz harte Aufschläge genauer annehmen und Bälle über Schulterhöhe nicht mehr ausweichen.",
+  ablauf: [
+    "Aufschläger schlagen Flatteraufschläge auf Schulter- bis Kopfhöhe der Annehmer.",
+    "Annehmer nehmen mit oberem Zuspiel an, Ziel ist der Zuspieler.",
+    "Regel: Beim ersten Kontakt des Teams sind mehrere Berührungen erlaubt, wenn sie in einer Aktion passieren. Der Ball darf aber nicht gefangen oder geworfen werden (FIVB-Regeln 9.2.3.2 und 9.2.2).",
+    "Erst nur obere Annahme, dann entscheidet der Annehmer selbst."
+  ],
+  punkte: [
+    "Früh unter den Ball kommen, Hände hoch und fest.",
+    "Finger hart machen, Ellenbogen zeigen leicht nach aussen.",
+    "Bei harten Bällen lieber im Bagger."
+  ],
+  fehler: [
+    ["Ball rutscht durch die Hände.", "Finger fester, Ball etwas früher vor der Stirn treffen."],
+    ["Annahme mit den Fingern bei harten Bällen.", "Regel: Nur bei Bällen über der Schulter, die nicht hart sind."]
+  ],
+  leichter: "Ball wird von der 3-m-Linie der anderen Seite geworfen.",
+  schwerer: "Gemischte Aufschläge, der Annehmer entscheidet zwischen Bagger und oben.",
+  material: "Ballwagen.",
+  coach: "Darauf achten, dass der Ball nicht kurz gehalten wird.",
+  sk: { v: [-1.2, 18.4], el: [
+    ["z", 5, 9.2, 2, 1.4, "Ziel"],
+    ["p", 4.5, -0.6, "S"], ["p", 2.5, 14.2, "A"], ["p", 6.5, 14.2, "L"], ["p", 6, 9.9, "Z"],
+    ["a", "auf", 4.5, -0.1, 2.6, 13.7, 0.4], ["a", "zsp", 2.7, 13.7, 5.6, 10.2, 0.5],
+    ["t", 2.5, 15.6, "Ball über der Schulter:"], ["t", 2.5, 16.1, "oben annehmen"]
+  ]}
+},
+{
+  id: "hinterfeld-hochball", t: "Hoher Ball aus der Tiefe", p: "vorb", int: 2, min: [12, 15], sp: [4, 10], n: 1,
+  th: ["schwierig", "zuspiel", "angriff"],
+  kurz: "Der Zuspieler kommt nicht an den Ball: Ein Hinterspieler stellt aus der Tiefe hoch nach aussen, der Angreifer schlägt gegen den Block.",
+  ziel: "Plan B für schlechte Annahmen: aus dem Hinterfeld einen hohen, angreifbaren Ball stellen.",
+  ablauf: [
+    "Trainer spielt den Ball ungenau ins Hinterfeld, weit weg vom Zuspieler.",
+    "Der nächste Hinterspieler ruft und stellt hoch auf Position 4, im Bagger oder oben.",
+    "Der Aussen schlägt gegen einen Block (Blocker oder Blockbrett) auf der Gegenseite.",
+    "8 Bälle, dann Wechsel. Zählt, wie viele Bälle angreifbar sind."
+  ],
+  wertung: [
+    ["+2", "Hoher Ball, Angreifer kann voll schlagen."],
+    ["+1", "Angreifer spielt einen kontrollierten Shot."],
+    ["−1", "Ball nicht angreifbar oder Fehler."]
+  ],
+  punkte: [
+    "Hoch und 1 bis 2 m vom Netz, nie ans Netz.",
+    "Den Körper zum Ziel drehen, bevor man spielt.",
+    "Angreifer wartet etwas länger und läuft spät an."
+  ],
+  fehler: [
+    ["Ball geht zu nah ans Netz.", "Ziel mit einem Hütchen 2 m vor dem Netz markieren."],
+    ["Bagger ohne Beine, Ball zu kurz.", "Mit den Beinen spielen, Plattform zum Ziel."]
+  ],
+  leichter: "Trainer wirft den Ball sanft ins Hinterfeld.",
+  schwerer: "Zwei Angreifer, der Stellende entscheidet zwischen Position 4 und Position 2.",
+  material: "Ballwagen, Hütchen.",
+  coach: "Hoch und weg vom Netz ist besser als schnell und genau.",
+  sk: { v: [5, 18.6], el: [
+    ["p", 4.5, 7.6, "T"], ["p", 2.5, 8.4, "B"], ["p", 6.2, 10, "Z"], ["p", 7, 16.3, "L"], ["p", 0.9, 11.6, "A"],
+    ["a", "wurf", 4.7, 8, 7, 15.7, 0.4], ["a", "zsp", 6.8, 15.9, 1.4, 10.3, -0.9], ["a", "ang", 1.2, 10.1, 3.4, 6]
+  ]}
+},
+{
+  id: "blockout-tool", t: "Angriff gegen den Block: Blockout und Shot", p: "schwer", int: 3, min: [15, 20], sp: [6, 12], n: 1,
+  th: ["angriff", "schwierig"],
+  kurz: "Angreifer gegen Doppelblock: aussen an die Hände schlagen, Shot hinter den Block oder hoch in die Tiefe.",
+  ziel: "Auch gegen einen guten Block punkten, statt geblockt zu werden oder ins Aus zu schlagen.",
+  ablauf: [
+    "Zuspieler stellt hoch auf Position 4. Auf der Gegenseite steht ein Doppelblock, dahinter 2 Abwehrspieler.",
+    "Der Angreifer wählt: Blockout (Ball an die äussere Hand des Blocks, er springt ins Aus), Shot hinter den Block oder hoch in die tiefe Ecke.",
+    "Jeder Angreifer 6 Bälle, dann Wechsel auf Position 2.",
+    "Der Block schliesst die Diagonale, damit Blockout und Linie die Lösungen sind."
+  ],
+  wertung: [
+    ["+2", "Punkt durch Blockout oder Shot."],
+    ["+1", "Ball im Feld, Gegner muss hoch verteidigen."],
+    ["−1", "Geblockt oder ins Aus ohne Blockberührung."]
+  ],
+  punkte: [
+    "Blockout: die äussere Hand des Aussenblockers anvisieren, Handgelenk dreht nach aussen.",
+    "Vor dem Schlag kurz auf den Block schauen.",
+    "Lieber ein kluger Shot als ein Schlag in den Block."
+  ],
+  fehler: [
+    ["Angreifer schlägt immer hart in den Block.", "Regel: Pro Serie muss jede Lösung einmal kommen."],
+    ["Blockout landet im Netz.", "Höher treffen, Ball etwas vor dem Körper."]
+  ],
+  leichter: "Einerblock oder Blockbrett.",
+  schwerer: "Ball etwas tiefer oder ungenauer gestellt.",
+  material: "Ballwagen, evtl. Blockbrett.",
+  coach: "Nach jeder Serie fragen: Welche Lösung hat am besten funktioniert?",
+  sk: { v: [3, 18.4], el: [
+    ["p", 1.6, 8.4, "B"], ["p", 2.6, 8.4, "B"], ["p", 7.2, 5, "G"], ["p", 2.4, 4, "G"],
+    ["p", 6.2, 10, "Z"], ["p", 1, 11.6, "A"], ["a", "zsp", 5.9, 9.9, 1.3, 10, -0.8],
+    ["a", "ang", 1.1, 10, 1.2, 8.9], ["a", "wurf", 1.1, 8.5, -1, 5.6, -0.3], ["a", "ang", 1.4, 10, 3.4, 6.6, 0.5], ["a", "ang", 1.4, 10, 7.8, 3.4, -0.2],
+    ["t", -0.6, 5.1, "Blockout"], ["t", 3.8, 6.8, "Shot"]
+  ]}
+},
+{
+  id: "hinterfeldangriff", t: "Angriff aus dem Hinterfeld: Pipe und Position 1", p: "schwer", int: 3, min: [15, 20], sp: [6, 12], n: 1,
+  th: ["angriff", "schwierig", "konter"],
+  kurz: "Angriff von hinter der 3-m-Linie aus der Mitte (Pipe) und von Position 1. Erst nach Freeball, dann aus dem Spiel.",
+  ziel: "Den Hinterfeldangriff zu einer echten Waffe machen, statt ihn nur als Notlösung zu spielen.",
+  ablauf: [
+    "Trainer wirft einen Freeball, die Annahme geht zum Zuspieler.",
+    "Der Zuspieler stellt etwa 1 m vor die 3-m-Linie: für die Pipe in die Mitte, für die Diagonale auf Position 1.",
+    "Regel: Ein Hinterspieler muss beim Absprung hinter der 3-m-Linie stehen und darf sie nicht berühren. Landen darf er davor (FIVB-Regel 13.2.2).",
+    "6 Bälle Pipe, 6 Bälle Position 1. Dann gegen Block und Abwehr."
+  ],
+  wertung: [
+    ["+2", "Punkt."],
+    ["+1", "Im Feld, Gegner muss verteidigen."],
+    ["−1", "Fehler oder Linienübertritt."]
+  ],
+  punkte: [
+    "Anlauf früher beginnen als vorne, der Ball ist weiter weg.",
+    "Absprung hinter der Linie, nach vorne-oben springen.",
+    "Zuspiel nicht zu nah ans Netz, sonst wird der Angreifer zu tief."
+  ],
+  fehler: [
+    ["Angreifer tritt auf die Linie.", "Absprungpunkt mit Klebeband 50 cm hinter der Linie markieren."],
+    ["Zuspiel zu nah am Netz.", "Zuspieler zielt auf einen Punkt 1 m vor der 3-m-Linie."]
+  ],
+  leichter: "Ball wird vom Trainer direkt zum Angreifer gestellt.",
+  schwerer: "Aus der echten Annahme gegen Aufschlag, Zuspieler wählt zwischen Pipe und Aussen.",
+  material: "Ballwagen, Klebeband.",
+  coach: "Bei jedem Ball auf den Absprung schauen: hinter der Linie?",
+  sk: { v: [3, 18.6], el: [
+    ["p", 4.5, 5, "T"], ["p", 6.2, 10, "Z"], ["p", 4.5, 16, "A"], ["p", 7.8, 15.8, "D"], ["p", 2, 15, "L"],
+    ["a", "wurf", 4.5, 5.5, 2.2, 14.5, -0.4], ["a", "pass", 2.4, 14.6, 5.8, 10.4, 0.4],
+    ["a", "zsp", 5.9, 10.4, 4.5, 11, 0.4], ["a", "lauf", 4.5, 15.5, 4.5, 13], ["a", "ang", 4.5, 12.7, 3, 4],
+    ["a", "lauf", 7.8, 15.3, 7.6, 13], ["t", 4.5, 17.6, "Absprung hinter der 3-m-Linie"]
+  ]}
+},
+{
+  id: "zuspieler-dump", t: "Zweiter Ball des Zuspielers", p: "schwer", int: 2, min: [10, 15], sp: [4, 10], n: 1,
+  th: ["zuspiel", "angriff", "konter"],
+  kurz: "Steht der Zuspieler vorne, kann er den zweiten Ball direkt über das Netz legen. Wann lohnt es sich?",
+  ziel: "Den Gegner mit dem zweiten Ball überraschen und so leichte Punkte machen.",
+  ablauf: [
+    "Zuspieler steht vorne. Trainer wirft Annahmen nah ans Netz.",
+    "Der Zuspieler springt und entscheidet: zuspielen oder mit der linken Hand (Rechtshänder) über das Netz legen.",
+    "Auf der Gegenseite stehen Block und Abwehr. Ist die Zone hinter dem Block leer, legt er.",
+    "Höchstens jeder vierte Ball als Überraschung, sonst wird er gelesen."
+  ],
+  punkte: [
+    "Gleich hochspringen wie beim Zuspiel, damit der Block nichts sieht.",
+    "Kurz hinter den Block oder in die Mitte legen.",
+    "Nur wenn der Ball nah am Netz und gut ist."
+  ],
+  fehler: [
+    ["Zuspieler legt bei jedem Ball.", "Gegner liest das sofort. Überraschung heisst selten."],
+    ["Körper dreht sich zum Netz, der Block merkt es.", "Haltung wie beim normalen Zuspiel."]
+  ],
+  leichter: "Ohne Block auf der Gegenseite.",
+  schwerer: "Der Block reagiert frei, der Zuspieler muss den Block lesen.",
+  material: "Ballwagen.",
+  coach: "Fragen, warum er gelegt hat oder nicht.",
+  sk: { v: [4.5, 16], el: [
+    ["z", 5.2, 6, 3, 2, "leer?"],
+    ["p", 7.4, 8.4, "B"], ["p", 4.5, 5.6, "G"], ["p", 1.8, 6.4, "G"],
+    ["p", 7.4, 15, "T"], ["p", 6.6, 9.7, "Z"], ["p", 1, 11.6, "A"],
+    ["a", "wurf", 7.4, 14.5, 6.8, 10.2, 0.3], ["a", "ang", 6.5, 9.4, 6.4, 7, 0.5], ["a", "zsp", 6.3, 10, 1.4, 10.2, -0.8]
+  ]}
+},
+{
+  id: "drei-ball-welle", t: "Drei-Ball-Welle", p: "schwer", int: 3, min: [15, 25], sp: [10, 14], n: 1,
+  th: ["sideout", "konter", "eigenfehler"],
+  kurz: "Team A bekommt drei Bälle in Folge: Aufschlag, Freeball und Downball. Nur wer mindestens zwei gewinnt, holt einen Punkt.",
+  ziel: "Sideout und Konter in Folge gewinnen, so wie man im Spiel einen Lauf des Gegners stoppt.",
+  ablauf: [
+    "6 gegen 6. Team B schlägt auf, Team A spielt den Ballwechsel aus.",
+    "Danach sofort ein Freeball vom Trainer zu A, dann ein Downball von der Seite B.",
+    "Gewinnt A mindestens 2 der 3 Bälle, bekommt A einen Wellenpunkt und rotiert. Sonst bekommt B den Punkt.",
+    "Nach 6 Wellen tauschen die Teams die Rollen."
+  ],
+  wertung: [
+    ["1", "Wellenpunkt für das Team, das 2 von 3 Ballwechseln gewinnt."]
+  ],
+  punkte: [
+    "Zwischen den Bällen sofort neu formieren, nicht diskutieren.",
+    "Freeball: alle laufen in ihre Angriffsposition.",
+    "Downball: Block geht nicht hoch, Abwehr steht tief."
+  ],
+  fehler: [
+    ["Nach einem verlorenen Ball lassen alle die Köpfe hängen.", "Sofort klatschen und weiter, der nächste Ball kommt in 3 s."]
+  ],
+  leichter: "Nur 2 Bälle: Aufschlag und Freeball.",
+  schwerer: "A braucht alle 3 Bälle für den Punkt.",
+  material: "Ballwagen beim Trainer, Leibchen.",
+  coach: "Tempo hochhalten, der nächste Ball kommt, sobald der letzte tot ist.",
+  sk: { v: [-1.2, 19.6], el: [
+    ["p", 4.5, -0.6, "S"], ["p", 9.9, 12, "T"], ["p", 4.5, 4, "G"],
+    ["p", 1.5, 10.4, "A"], ["p", 4.5, 10.4, "M"], ["p", 7.5, 10.4, "Z"], ["p", 1.5, 15, "L"], ["p", 4.5, 15.6, "A"], ["p", 7.5, 15, "D"],
+    ["a", "auf", 4.5, -0.1, 4.5, 15, 0.3], ["a", "wurf", 9.5, 12.2, 7.6, 14.4, 0.4], ["a", "ang", 4.5, 4.5, 2, 14.4, -0.3],
+    ["t", 6.6, 1.6, "1 Aufschlag"], ["t", 9.9, 13.2, "2 Freeball"], ["t", 1.6, 2.2, "3 Downball"]
+  ]}
+},
+{
+  id: "aufholjagd", t: "Aufholjagd ab 18:22", p: "spiel", int: 3, min: [15, 25], sp: [12, 14], n: 1,
+  th: ["kopf", "eigenfehler", "rotation"],
+  kurz: "Jeder Satz startet bei 18:22. Das hintere Team muss den Lauf drehen, das vordere Team darf nicht einbrechen.",
+  ziel: "Ruhig bleiben im Rückstand und einen Lauf des Gegners stoppen, statt selbst einzubrechen.",
+  ablauf: [
+    "6 gegen 6. Team A beginnt mit 18, Team B mit 22. Team B schlägt auf.",
+    "Gespielt wird bis 25 mit 2 Punkten Abstand.",
+    "Nächster Satz: Rollen tauschen, beide Teams rotieren um eine Position.",
+    "Nach jedem Satz 30 s: Was hat den Lauf gestoppt oder gestartet?"
+  ],
+  punkte: [
+    "Im Rückstand: einen Ball nach dem anderen, kein Risiko beim Aufschlag ohne Grund.",
+    "In Führung: den eigenen Plan weiterspielen, nicht passiv werden.",
+    "Nach jedem Punkt kurz zusammenkommen."
+  ],
+  fehler: [
+    ["Nach 2 Punkten Rückstand mehr Risiko und mehr Fehler.", "Regel für das hintere Team: Aufschlagfehler zählt doppelt."],
+    ["Führendes Team spielt nur noch sicher und passiv.", "Weiter angreifen, Druck im Aufschlag behalten."]
+  ],
+  leichter: "Start bei 20:22.",
+  schwerer: "Start bei 16:22, oder das führende Team bekommt Fehler doppelt angerechnet.",
+  material: "Leibchen, Punktetafel.",
+  coach: "Nach jedem Satz kurz fragen, was den Lauf gestoppt hat.",
+  sk: { v: [-0.5, 18.6], el: [
+    ["t", 4.5, 1.2, "Team B: 22"], ["t", 4.5, 17.8, "Team A: 18"],
+    ["p", 1.5, 7.6, "X"], ["p", 4.5, 7.6, "X"], ["p", 7.5, 7.6, "X"], ["p", 1.5, 3.4, "X"], ["p", 4.5, 2.8, "X"], ["p", 7.5, 3.4, "X"],
+    ["p", 1.5, 10.4, "X"], ["p", 4.5, 10.4, "X"], ["p", 7.5, 10.4, "X"], ["p", 1.5, 14.6, "X"], ["p", 4.5, 15.2, "X"], ["p", 7.5, 14.6, "X"]
+  ]}
+},
+{
+  id: "volleyball-tennis", t: "Volleyball-Tennis", p: "spiel", int: 1, min: [10, 20], sp: [4, 16], n: 1,
+  th: ["spass", "abwehr"],
+  kurz: "2 gegen 2 oder 3 gegen 3: Nach jedem Kontakt darf der Ball einmal auf den Boden springen.",
+  ziel: "Viele Kontakte, langes Spiel, Spass. Gut zum Schluss oder für müde Beine.",
+  ablauf: [
+    "Kleinfeld oder halbes Feld, Netz normal hoch.",
+    "Pro Seite höchstens drei Kontakte, zwischen den Kontakten darf der Ball einmal aufspringen.",
+    "Angriff nur als Shot, kein harter Schlag.",
+    "Sätze bis 11, Sieger bleibt auf dem Feld."
+  ],
+  punkte: [
+    "Den Aufprall nutzen, um richtig unter den Ball zu kommen.",
+    "Sauberes oberes Zuspiel.",
+    "Platzieren statt schlagen."
+  ],
+  fehler: [
+    ["Ball springt zweimal.", "Früher hinlaufen, der Aufprall gibt Zeit, aber nicht unendlich."]
+  ],
+  leichter: "Zwei Aufpraller erlaubt.",
+  schwerer: "Aufprall nur noch beim ersten Kontakt.",
+  material: "1 Ball pro Feld, Band zum Teilen.",
+  coach: "Locker lassen, Lachen ist erlaubt.",
+  sk: { v: [-0.5, 18.6], el: [
+    ["l", 4.5, -0.3, 4.5, 18.3],
+    ["p", 1.6, 4.5, "X"], ["p", 3, 7, "X"], ["p", 1.6, 13.5, "X"], ["p", 3, 11, "X"],
+    ["a", "wurf", 2, 4.8, 2.4, 14, 0.6], ["t", 2.2, 15.4, "1 x Aufprall"]
+  ]}
+},
+{
+  id: "dehnen-boden", t: "Dehnen am Boden mit Atmung", p: "cool", int: 1, min: [6, 10], sp: [2, 20], n: 0,
+  th: ["koerper", "kopf"],
+  kurz: "5 ruhige Positionen am Boden mit langer Ausatmung: Hüfte, Oberschenkel, Rücken, Schultern.",
+  ziel: "Puls runter, Muskeln lockern und das Training ruhig beenden.",
+  ablauf: [
+    "Alle auf Matten oder dem Hallenboden, einer leitet an.",
+    "Jede Position 40 bis 60 s, 4 s einatmen, 6 s ausatmen."
+  ],
+  st: [
+    ["Kind-Position", "60 s", "Knie breit, Arme weit nach vorne, Stirn am Boden."],
+    ["Taube (Hüfte)", "45 s pro Seite", "Vorderes Bein angewinkelt vor dem Körper, Oberkörper langsam nach vorne."],
+    ["Oberschenkel vorne in Seitlage", "40 s pro Seite", "Ferse zum Gesäss ziehen, Hüfte nach vorne."],
+    ["Drehsitz", "40 s pro Seite", "Ein Bein über das andere, Oberkörper dreht zur Seite des oberen Knies."],
+    ["Rückenlage, Arme seitlich", "60 s", "Knie fallen zur Seite, Schultern bleiben am Boden, Seite wechseln."]
+  ],
+  punkte: [
+    "Dehnen bis zu einem leichten Zug, nicht bis zum Schmerz.",
+    "Lange ausatmen, ruhig werden.",
+    "Nicht wippen."
+  ],
+  fehler: [
+    ["Alle reden und dehnen nur nebenbei.", "Eine Minute ganz ruhig, dann reden."]
+  ],
+  leichter: "Nur 3 Positionen.",
+  schwerer: "Jede Position 90 s.",
+  material: "Matten, wenn vorhanden.",
+  coach: "Am Ende kurz sagen, was nächstes Training dran ist."
 }
 ];
 
@@ -1606,5 +2082,10 @@ const VORLAGEN = [
     ["reaktionsstarts", 8], ["hueft-rumpf-band", 10], ["zuspiel-dreieck", 8], ["pause", 2],
     ["butterfly", 12], ["aufschlag-belastung", 12], ["pause", 2], ["naht-annahme", 15], ["pause", 3],
     ["zwei-gegen-zwei", 40], ["pass-kreis", 8]
+  ]},
+  { id: "angriff-plan-b", t: "Angriff und Plan B", info: "1 Netz · Hinterfeld und schwierige Bälle", n: 1, b: [
+    ["netzball", 10], ["partner-stabi", 9], ["anlauf-rhythmus", 8], ["pause", 2],
+    ["hinterfeld-hochball", 14], ["blockout-tool", 18], ["pause", 2],
+    ["hinterfeldangriff", 20], ["pause", 2], ["aufholjagd", 25], ["dehnen-boden", 10]
   ]}
 ];

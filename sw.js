@@ -1,6 +1,6 @@
 // Offline-Cache. Bei jeder Änderung CACHE hochzählen.
 // Mit Internet immer zuerst die neue Version laden, ohne Internet (oder nach 3 s) die gespeicherte.
-const CACHE = "netzplan-3";
+const CACHE = "netzplan-4";
 const DATEIEN = ["./", "index.html", "app.js", "uebungen.js", "manifest.webmanifest", "icon.svg", "icon-180.png", "icon-192.png", "icon-512.png"];
 self.addEventListener("install", e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(DATEIEN.map(u => new Request(u, { cache: "reload" })))));

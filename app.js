@@ -455,5 +455,9 @@ document.getElementById("dlgEigen").addEventListener("close", e => {
 });
 
 window.addEventListener("hashchange", async () => { await linkLaden(); render(); });
-if ("serviceWorker" in navigator && location.protocol.startsWith("http") && !document.body.dataset.einzeldatei) navigator.serviceWorker.register("sw.js").catch(() => {});
+if ("serviceWorker" in navigator && location.protocol.startsWith("http") && !document.body.dataset.einzeldatei) {
+  // Kommt eine neue Version an, Seite einmal neu laden, damit sie sofort gilt.
+  if (navigator.serviceWorker.controller) navigator.serviceWorker.addEventListener("controllerchange", () => location.reload(), { once: true });
+  navigator.serviceWorker.register("sw.js").catch(() => {});
+}
 linkLaden().then(render);

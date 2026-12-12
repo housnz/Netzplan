@@ -94,7 +94,10 @@ function unb64url(s) {
   return Uint8Array.from(bin, c => c.charCodeAt(0));
 }
 async function kodieren(p) {
-  const json = JSON.stringify(p);
+  // Nur eigene Übungen mitschicken, die noch im Training vorkommen.
+  const c = {};
+  for (const b of p.b) if (p.c && p.c[b.x]) c[b.x] = p.c[b.x];
+  const json = JSON.stringify({ ...p, c });
   if ("CompressionStream" in window) {
     const st = new Blob([json]).stream().pipeThrough(new CompressionStream("deflate-raw"));
     return "z" + b64url(new Uint8Array(await new Response(st).arrayBuffer()));
@@ -240,7 +243,7 @@ function blockHtml(b, u, i, start, schwerNr) {
 function renderBib() {
   let h = `<h3 class="sec-title">Vorlagen</h3><div class="tpl">` +
     VORLAGEN.map(v => `<button data-vorlage="${v.id}"><b>${esc(v.t)}</b>${esc(v.info)} · ${v.b.reduce((s, b) => s + b[1], 0)} Min</button>`).join("") + `</div>`;
-  h += `<h3 class="sec-title">Übungen</h3><input class="search" id="suche" type="search" placeholder="Suchen, z. B. Annahme, Block, 3 gegen 3" value="${esc(S.suche)}">`;
+  h += `<h3 class="sec-title">Übungen</h3><button class="btn sec full" data-act="eigen" style="margin-bottom:10px">+ Eigene Übung kurz beschreiben</button><input class="search" id="suche" type="search" placeholder="Suchen, z. B. Annahme, Block, 3 gegen 3" value="${esc(S.suche)}">`;
   h += `<div class="chips" id="chipsPhase"></div><div class="chips" id="chipsThema"></div><div id="liste"></div>`;
   return h;
 }
@@ -256,7 +259,7 @@ function renderListe() {
     (liste.length ? liste.map(u => `<div class="lib" data-open="${u.id}"><div class="bar" style="background:${farbe(u)}"></div>
       <div class="t"><b>${esc(u.t)}</b><span>${esc(PHASEN[u.p].name)} · ${bereich(u.sp[0], u.sp[1])} Spieler · ${bereich(u.min[0], u.min[1])} Min</span></div>
       <button class="add" data-add="${u.id}" aria-label="Ins Training">+</button></div>`).join("")
-      : `<div class="card empty"><p>Keine Übung passt. Filter lockern?</p></div>`);
+      : `<div class="card empty"><p>Keine Übung passt. Filter lockern oder oben eine eigene Übung beschreiben.</p></div>`);
 }
 async function vorlageAnwenden(id) {
   const v = VORLAGEN.find(x => x.id === id);
@@ -415,7 +418,10 @@ document.addEventListener("click", async e => {
     case "pause": return aendern(p => { p.b.push({ x: "pause", m: 2, no: "" }); });
     case "leeren": if (await frage("Alle Übungen aus diesem Training entfernen?")) aendern(p => { p.b = []; p.c = {}; }); return;
     case "eck": return eckdatenOeffnen();
-    case "eigen": return document.getElementById("dlgEigen").showModal();
+    case "eigen":
+      // Aus der Bibliothek: gewählte Phase gleich übernehmen.
+      document.getElementById("selPhase").value = S.screen === "bib" && S.phase ? S.phase : "schwer";
+      return document.getElementById("dlgEigen").showModal();
     case "kopieren": {
       const url = await teilenLink();
       try { await navigator.clipboard.writeText(teilText(plan(), url)); toast("Link kopiert."); }

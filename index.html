@@ -161,11 +161,12 @@
 
 <dialog id="dlgEigen"><form id="fEigen">
   <h2>Eigene Übung</h2>
-  <label>Titel<input name="t" maxlength="60" required></label>
+  <p style="margin:0 0 8px;color:#64748b;font-size:14px">Gilt für dieses Training und wird mit dem Link geteilt.</p>
+  <label>Titel<input name="t" maxlength="60" required placeholder="z. B. Koordinationsleiter"></label>
   <div class="two"><label>Phase<select name="p" id="selPhase"></select></label>
   <label>Belastung<select name="int"><option value="1">locker</option><option value="2" selected>mittel</option><option value="3">hoch</option></select></label></div>
   <label>Minuten<input type="number" name="m" min="1" max="90" value="10" inputmode="numeric"></label>
-  <label>Beschreibung<textarea name="kurz" rows="4" maxlength="400" placeholder="Ablauf in Stichworten"></textarea></label>
+  <label>Beschreibung<textarea name="kurz" rows="4" maxlength="400" placeholder="Kurz in Stichworten, z. B.: 2 Leitern, je 3 Durchgänge Skipping, Sidestep, rein-raus. Am Ende Sprint zum Netz."></textarea></label>
   <div class="actions"><button type="button" class="btn sec" data-close="cancel">Abbrechen</button><button type="button" class="btn" data-close="ok">Einfügen</button></div>
 </form></dialog>
 

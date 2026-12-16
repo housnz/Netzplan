@@ -254,10 +254,10 @@ function renderListe() {
   const q = S.suche.trim().toLowerCase();
   const liste = UEBUNGEN.filter(u =>
     (!S.phase || u.p === S.phase) && (!S.thema || u.th.includes(S.thema)) &&
-    (!q || [u.t, u.kurz, u.ziel, ...u.th.map(t => THEMEN[t])].join(" ").toLowerCase().includes(q)));
+    (!q || [u.t, u.kurz, u.ziel, u.q ? "Swiss Volley" : "", ...u.th.map(t => THEMEN[t])].join(" ").toLowerCase().includes(q)));
   document.getElementById("liste").innerHTML = `<div class="count">${liste.length} von ${UEBUNGEN.length} Übungen</div>` +
     (liste.length ? liste.map(u => `<div class="lib" data-open="${u.id}"><div class="bar" style="background:${farbe(u)}"></div>
-      <div class="t"><b>${esc(u.t)}</b><span>${esc(PHASEN[u.p].name)} · ${bereich(u.sp[0], u.sp[1])} Spieler · ${bereich(u.min[0], u.min[1])} Min</span></div>
+      <div class="t"><b>${esc(u.t)}</b><span>${esc(PHASEN[u.p].name)}${u.q ? " · Swiss Volley" : ""} · ${bereich(u.sp[0], u.sp[1])} Spieler · ${bereich(u.min[0], u.min[1])} Min</span></div>
       <button class="add" data-add="${u.id}" aria-label="Ins Training">+</button></div>`).join("")
       : `<div class="card empty"><p>Keine Übung passt. Filter lockern oder oben eine eigene Übung beschreiben.</p></div>`);
 }
@@ -288,11 +288,13 @@ function renderDetail() {
   h += `<div class="card"><h3>Ablauf</h3><ol class="steps">${u.ablauf.map(s => `<li>${esc(s)}</li>`).join("")}</ol></div>`;
   if (u.wertung) h += `<div class="card"><h3>Wertung</h3><div class="scorebox">${u.wertung.map(([pt, tx]) => `<span class="pl" style="color:${/^[−-]|Gegner/.test(pt) ? "#dc2626" : "#15803d"}">${esc(pt)}</span><span>${esc(tx)}</span>`).join("")}</div></div>`;
   h += `<div class="card"><h3>Worauf achten</h3><ul class="pts">${u.punkte.map(s => `<li>${esc(s)}</li>`).join("")}</ul></div>`;
-  h += `<div class="card trainer-only"><h3>Für den Trainer: häufige Fehler</h3>${u.fehler.map(([f, k]) => `<div class="fk"><b>${esc(f)}</b><span>→ ${esc(k)}</span></div>`).join("")}
+  if (u.fr) h += `<div class="card"><h3>Fragen an die Spieler</h3><ul class="pts">${u.fr.map(s => `<li>${esc(s)}</li>`).join("")}</ul></div>`;
+  h += `<div class="card trainer-only"><h3>${u.fehler.length ? "Für den Trainer: häufige Fehler" : "Für den Trainer"}</h3>${u.fehler.map(([f, k]) => `<div class="fk"><b>${esc(f)}</b><span>→ ${esc(k)}</span></div>`).join("")}
     <div class="fk"><b>Kurz in der Halle</b><span>${esc(u.coach)}</span></div></div>`;
   h += `<div class="hidden-hint">Häufige Fehler und Korrekturen: oben auf „Trainer“ umschalten.</div>`;
   h += `<div class="card"><h3>Varianten</h3><div class="var"><div><b style="color:#15803d">Leichter</b>${esc(u.leichter)}</div><div><b style="color:#dc2626">Schwerer</b>${esc(u.schwerer)}</div></div></div>`;
   h += `<div class="card"><h3>Material</h3><div>${esc(u.material)}</div></div>`;
+  if (u.q) h += `<div class="card"><h3>Quelle</h3><div>Swiss Volley, veröffentlicht auf <a href="${esc(u.q)}" target="_blank" rel="noopener">mobilesport.ch</a> (Lizenz CC BY-NC-SA 4.0). Für H1 angepasst: ${esc(u.anp)}</div></div>`;
   h += `<div class="sticky"><button class="btn full" data-add="${u.id}">Ins Training (${standardMin(u)} Min)</button></div>`;
   return h;
 }

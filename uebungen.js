@@ -2048,6 +2048,543 @@ const UEBUNGEN = [
   schwerer: "Jede Position 90 s.",
   material: "Matten, wenn vorhanden.",
   coach: "Am Ende kurz sagen, was nächstes Training dran ist."
+},
+// ---------------- PAKET 5: SWISS VOLLEY (mobilesport.ch, CC BY-NC-SA 4.0) ----------------
+{
+  id: "sv-half-speedgame", t: "Half-Speedgame", p: "schwer", int: 3, min: [15, 20], sp: [10, 12], n: 1,
+  th: ["aufschlag", "abwehr", "eigenfehler"],
+  kurz: "4 gegen 4 auf 2/3 des Feldes. Wer den Punkt macht, wechselt ein Duo aus und schlägt sofort wieder auf.",
+  ziel: "Mit mutigem Aufschlag Druck machen und nach dem Aufschlag sofort in die Abwehrposition gehen.",
+  ablauf: [
+    "Feld auf 2/3 der Breite verkleinern (6 m). 6 Spieler pro Seite, je 4 auf dem Feld, 2 warten als Duo hinter der Grundlinie.",
+    "Team 1 schlägt auf Team 2 auf, der Ballwechsel wird ausgespielt.",
+    "Punkt für Team 1: Das wartende Duo von Team 1 ersetzt ein Duo auf dem Feld und schlägt sofort auf. Team 2 bleibt gleich, aber höchstens 3 Ballwechsel lang.",
+    "Punkt für Team 2: Dasselbe umgekehrt. Das wartende Duo von Team 2 kommt rein und schlägt auf.",
+    "Hoher Rhythmus: Der nächste Aufschlag kommt, sobald das neue Duo steht.",
+    "Nach jedem Satz rücken die Duos eine Linie weiter."
+  ],
+  wertung: [
+    ["Start 18:18", "Satz bis 25."]
+  ],
+  punkte: [
+    "Der Aufschlag ist die einzige Aktion ohne Zeitdruck und die erste Angriffsmöglichkeit.",
+    "Mutig aufschlagen: Ein guter Aufschlag verhindert einen kontrollierten Aufbau, dann ist der Gegenangriff leichter zu verteidigen.",
+    "Nach dem Aufschlag sofort in die Grundposition Abwehr."
+  ],
+  fehler: [],
+  fr: [
+    "In welchen Situationen ist es sinnvoll, viel Risiko im Aufschlag einzugehen, und in welchen weniger?",
+    "Wie kannst du den Ball aufwerfen, um mit dem Aufschlag Druck zu machen?",
+    "Wie kannst du aufschlagen, um die Annahme möglichst zu erschweren?",
+    "Was ist deine nächste Aktion nach dem Aufschlag? Weshalb?"
+  ],
+  leichter: "Der zweite Ballkontakt wird gefangen und geworfen.",
+  schwerer: "Spielfeld weiter verkleinern.",
+  material: "Hütchen oder Klebband für die Feldgrenze.",
+  coach: "Tempo hochhalten: Neues Duo rein, sofort aufschlagen.",
+  q: "https://www.mobilesport.ch/volleyball/volleyball-trainingsformen-mit-mutigem-service-eine-vorteilhafte-situation-schaffen-half-speedgame/",
+  anp: "Normaler Aufschlag und Angriff mit Sprung, wie im Spiel. Feldbreite 6 m statt kurzes Netz.",
+  sk: { v: [-1.2, 18.8], el: [
+    ["z", 6, 0, 3, 18, "aus"],
+    ["p", 1, -0.6, "S"], ["p", 4.6, 3.4, "G"], ["p", 1.2, 7.4, "G"], ["p", 4.6, 7.4, "G"],
+    ["p", 1, 14, "X"], ["p", 4.2, 14, "X"], ["p", 2.6, 16.2, "X"], ["p", 5.2, 15.2, "X"],
+    ["a", "auf", 1, -0.1, 2.4, 15.7, 0.5], ["a", "lauf", 1, -0.1, 1.2, 3.4, 0],
+    ["t", 3, 18.6, "Wartendes Duo hinter der Linie"]
+  ]}
+},
+{
+  id: "sv-nimm-an-und-lauf", t: "Nimm an und lauf!", p: "schwer", int: 2, min: [15, 20], sp: [10, 12], n: 1,
+  th: ["annahme", "sideout", "angriff"],
+  kurz: "Drei Annahmespieler spielen den Aufschlag hoch ins Haus, laufen sofort an und greifen in eine Zielzone an.",
+  ziel: "Die Annahme zu dritt organisieren, hoch ins Haus spielen und schnell in die Startposition Angriff kommen.",
+  ablauf: [
+    "Feld auf 6 m Breite verkleinern. 6 Spieler pro Seite. Die Ballwechsel finden abwechselnd auf beiden Seiten statt.",
+    "Aufschläger schlägt auf einen der drei Annahmespieler auf und geht danach sofort in die Grundposition Abwehr.",
+    "Annahme hoch ins Haus. Alle drei Annahmespieler laufen sofort in die Startposition Angriff.",
+    "Zuspieler spielt auf Position 4, Position 2 oder Hinterfeld Position 6.",
+    "Angriff in die markierte Zielzone. Der Aufschläger verteidigt und fängt den Ball danach.",
+    "Nach 12 Aufschlägen wechseln die Duos: Aufschläger und Wartender, dann Zuspieler und Position 2, dann Position 6 und Position 4."
+  ],
+  punkte: [
+    "Ball möglichst früh treffen und aktiv aus einer stabilen Position spielen.",
+    "Lieber seitlich und stabil annehmen als frontal und in Bewegung.",
+    "Hoch ins Haus, damit der Zuspieler alle Optionen hat."
+  ],
+  fehler: [],
+  fr: [
+    "Was könnt ihr vor der Annahme tun, um die Chance auf eine gute Annahme zu erhöhen?",
+    "Weshalb ist eine hohe Annahme ins Haus wichtig?",
+    "Wie gebe ich meinem Zuspieler Raum und Zeit?"
+  ],
+  leichter: "Aufschlag als Wurf.",
+  schwerer: "Eine Anzahl Treffer in die Zielzone als Ziel vorgeben.",
+  material: "Hütchen für Feldgrenze und Zielzone.",
+  coach: "Nach der Annahme sofort laufen, nicht dem Ball nachschauen.",
+  q: "https://www.mobilesport.ch/volleyball/volleyball-trainingsformen-mit-der-annahme-das-offensivspiel-bestmoeglich-einleiten-nimm-an-und-lauf/",
+  anp: "Normaler Aufschlag statt Wurf als Grundform. Feld 6 m breit (2/3 des Feldes).",
+  sk: { v: [-1.2, 18.8], el: [
+    ["z", 0, 0, 2.5, 9, "Zielzone"], ["l", 6, -0.3, 6, 18.3],
+    ["p", 3.6, -0.6, "S"], ["p", 5.2, -0.6, "X"],
+    ["p", 1.2, 14.6, "A"], ["p", 3, 15.8, "X"], ["p", 4.8, 14.6, "D"], ["p", 5.3, 17.2, "Z"],
+    ["a", "auf", 3.6, -0.1, 3, 15.3, 0], ["a", "lauf", 3.4, -0.1, 3.9, 4.2, 0],
+    ["a", "lauf", 5.3, 16.7, 5, 10.1, 0], ["a", "lauf", 1.2, 14.1, 0.4, 12.2, 0.4],
+    ["a", "ang", 0.8, 10.4, 1.3, 6, 0]
+  ]}
+},
+{
+  id: "sv-hit-it", t: "6 gegen 3: Hit it if you can", p: "schwer", int: 3, min: [20, 25], sp: [10, 13], n: 1,
+  th: ["angriff", "sideout", "konter"],
+  kurz: "Sechs greifen gegen drei Hinterspieler an. Harte Diagonalangriffe in die tiefen Ecken zählen doppelt.",
+  ziel: "Schnell und explosiv anlaufen und den Ball hart diagonal in die markierte Zone angreifen.",
+  ablauf: [
+    "Team 2 steht mit 6 Spielern in einer Rotation. Team 1 hat nur 3 Hinterspieler auf dem Feld. Dazu kommen 3 Aufschläger und 1 Downball-Spieler an der Seite.",
+    "1. Ball: Aufschlag auf Team 2. Team 2 baut auf und greift an: über Position 3 (Richtung frei) oder über Position 2 und 4 (hart diagonal).",
+    "Die 3 Hinterspieler von Team 1 verteidigen und fangen den Ball.",
+    "2. Ball: Team 2 geht in die Grundposition Abwehr. Der Downball-Spieler spielt einen Downball auf Team 2, wieder Aufbau und Angriff wie beim 1. Ball.",
+    "Die Vorderzone auf der Seite von Team 1 ist aus.",
+    "Die Aufschläger wechseln sich ab und zählen den Spielstand laut. Nach dem Satz schlägt Team 2 auf Team 1 auf, und ein neuer Downball-Spieler wird bestimmt.",
+    "Zwei Rotationen, je zwei Sätze."
+  ],
+  wertung: [
+    ["Start 18:20", "Team 2 liegt hinten. Satz bis 25."],
+    ["2 Punkte", "Direkter Punkt von Team 2 in die markierte Zone lang diagonal."],
+    ["Gegner +1", "Team 1 verteidigt hoch ins Haus und fängt den Ball."]
+  ],
+  punkte: [
+    "So früh wie möglich in die Startposition Angriff.",
+    "Kontrolliertes Zuspiel, dann harter Angriff.",
+    "Risiko steuern: in jeder Situation die beste Option wählen."
+  ],
+  fehler: [],
+  fr: [
+    "Wie kannst du deinen Angriff ideal vorbereiten?",
+    "Wie kannst du anlaufen, um explosiv abzuspringen?",
+    "Weshalb soll die Zone mit einem harten Angriff getroffen werden?"
+  ],
+  leichter: "Aufschlag als Wurf. Der Trainer spielt Freebälle statt Downbälle.",
+  schwerer: "Nur harte Diagonalangriffe oder Angriffe über Position 3 geben Punkte.",
+  material: "Bestehende Linien als Zielzone nutzen, keine Matten.",
+  coach: "Spielstand laut zählen lassen. Doppelpunkte bewusst feiern.",
+  q: "https://www.mobilesport.ch/volleyball/volleyball-trainingsformen-mit-mutigem-und-variantenreichem-offensivspiel-punkten-6-gegen-3-hit-it-if-you-can/",
+  anp: "Original im System 6-2 mit Rotation 5 und 6. Bei euch im eigenen System, zum Beispiel mit eurer Problemrotation.",
+  sk: { v: [-1.2, 18.8], el: [
+    ["z", 0, 0, 2, 3, "x2"], ["z", 7, 0, 2, 3, "x2"], ["z", 0, 6, 9, 3, ""], ["t", 0.8, 8, "aus"],
+    ["p", 3, -0.6, "S"], ["p", 9.9, 3.5, "X"],
+    ["p", 1.5, 2.8, "G"], ["p", 4.5, 1.8, "G"], ["p", 7.5, 2.8, "G"],
+    ["p", 1.6, 14.4, "A"], ["p", 4.5, 15.6, "L"], ["p", 7.4, 14.4, "A"], ["p", 4.5, 10.6, "M"], ["p", 7.6, 11.3, "D"], ["p", 6.5, 10.2, "Z"],
+    ["a", "auf", 3, -0.1, 4.3, 15.1, 0],
+    ["a", "ang", 1.4, 10, 7.8, 2, 0], ["a", "ang", 7.7, 10.6, 1.2, 2, 0]
+  ]}
+},
+{
+  id: "sv-best-of-4", t: "Best of 4: Block lesen", p: "schwer", int: 3, min: [15, 20], sp: [11, 13], n: 1,
+  th: ["block", "abwehr"],
+  kurz: "Minisätze mit 4 Aufschlägen. Der Block wählt seine Startposition nach den Angriffsoptionen des Gegners.",
+  ziel: "Die Startposition Block passend zu den Angriffsmöglichkeiten wählen und die Optionen des Gegners einschränken.",
+  ablauf: [
+    "Team 2 schlägt auf Team 1 auf (2/3 des Feldes). Team 1 baut auf und greift über Position 2, 3 oder 4 an.",
+    "Team 2 blockt und verteidigt, spielt den zweiten Kontakt und fängt den Ball. Dann geht der Ball zurück zum Trainer.",
+    "Minisatz mit 4 Aufschlägen: In den ersten drei muss jeder Angreifer einmal angreifen (Position 2, 3 und 4).",
+    "Im vierten Ballwechsel entscheidet der Zuspieler frei.",
+    "Wechsel: Aussen 1 und 2 mit Aussen 3 und 4, Mitte 1, 2 und 3 der Reihe nach, Diagonal 1 mit 2, Zuspieler 1 mit 2."
+  ],
+  wertung: [
+    ["Satzgewinn", "Kill-Block von Team 2 oder Blockout von Team 1 entscheidet den Minisatz sofort."],
+    ["+1 Team 2", "Team 2 fängt den zweiten Kontakt, oder Angriffsfehler Team 1."],
+    ["+1 Team 1", "Team 2 kann den zweiten Kontakt nicht fangen, oder Aufschlagfehler Team 2."],
+    ["Ass", "Erstes Ass im Minisatz: kein Punkt, Freeball für Team 1. Zweites Ass: Punkt für Team 2."]
+  ],
+  punkte: [
+    "Ein Block ist auch ohne Ballkontakt erfolgreich, wenn er den Angreifer in eine Richtung zwingt.",
+    "Das Spiel des Gegners lesen und rasch verschieben.",
+    "Hände vor dem Angriffsschlag möglichst nah an den Ball, über das Netz greifen."
+  ],
+  fehler: [],
+  fr: [
+    "Was machst du im Block, wenn auf der anderen Seite nur noch zwei oder eine Angriffsoption bleibt?",
+    "Wann passt du deine Startposition Block an?",
+    "Worauf achtest du bei der Blockposition?"
+  ],
+  leichter: "Freebälle vom Trainer statt Aufschläge.",
+  schwerer: "Keine Zuspielreihenfolge vorgeben.",
+  material: "Hütchen für das 2/3-Feld, Bälle beim Trainer.",
+  coach: "Vor jedem Aufschlag laut ansagen lassen, wie viele Optionen der Gegner noch hat.",
+  q: "https://www.mobilesport.ch/volleyball/volleyball-trainingsformen-mit-dem-block-die-gegnerischen-angriffsoptionen-gezielt-einschraenken-best-of-4/",
+  anp: "Original im System 5-1 mit genau 13 Rollen. Mit 12 Spielern macht der Trainer den Freeball nach dem ersten Ass.",
+  sk: { v: [-1.2, 19.2], el: [
+    ["z", 0, 0, 2.5, 6, "aus"],
+    ["p", 4.5, 3.4, "G"], ["p", 7.5, 3.4, "G"], ["p", 1.4, 7.8, "G"], ["p", 3.4, 7.4, "G"], ["p", 5.6, 7.8, "G"],
+    ["p", 1.5, 9.8, "A"], ["p", 4.5, 9.8, "M"], ["p", 7.5, 9.8, "Z"], ["p", 2.4, 14.6, "M"], ["p", 7.4, 14.6, "D"],
+    ["p", 6.8, 18.7, "S"], ["p", -0.9, 12.6, "T"],
+    ["a", "auf", 6.8, 18.2, 4.6, 4, 0.6], ["a", "lauf", 4.5, 10.3, 2.1, 10.3, 0.4],
+    ["t", 3.4, 17.4, "Block wählt: 2, 3 oder 4?"]
+  ]}
+},
+{
+  id: "sv-blocke-oder-lauf", t: "Blocke oder lauf!", p: "schwer", int: 3, min: [15, 20], sp: [8, 16], n: 1,
+  th: ["block", "abwehr", "konter"],
+  kurz: "2 gegen 2 auf dem halben Feld. Der Netzspieler entscheidet blitzschnell: blocken oder lösen.",
+  ziel: "Schnell entscheiden, ob blocken oder lösen, und danach sofort in die Startposition Abwehr.",
+  ablauf: [
+    "Feld der Länge nach halbieren (4,5 m breit). 4 Spieler pro Seite, je 2 auf dem Feld.",
+    "Der Werfer auf der anderen Seite wählt jedes Mal eine von zwei Varianten und wirft den Ball von unten über das Netz.",
+    "Variante 1: Der Netzspieler löst vom Netz. Abwehr durch einen der beiden, Zuspiel durch den anderen, Angriff. Der Ballwechsel wird ausgespielt.",
+    "Variante 2: Der Netzspieler blockt. Der Hinterspieler verteidigt, der Blocker spielt zu, der Hinterspieler greift an. Der Ballwechsel wird ausgespielt.",
+    "Zwei Werfer wechseln sich ab und werfen zusammen 6 Bälle. Nach jedem Ballwechsel kommen die Wartenden aufs Feld.",
+    "Nach 6 Ballwechseln ersetzen die Gegner die Werfer. Nach 4 Durchgängen Seite wechseln: Block auf Position 2 statt 4."
+  ],
+  punkte: [
+    "Der Block schränkt den Angreifer ein, auch ohne Ballkontakt.",
+    "Beim Lösen den Ball und den Angreifer im Blick behalten.",
+    "Nach dem Lösen stabil stehen, bevor der Angriff kommt."
+  ],
+  fehler: [],
+  fr: [
+    "Wie kommst du aus der Startposition Block möglichst schnell in die Startposition Abwehr?",
+    "Worauf achtest du nach dem Lösen vom Block?",
+    "Worauf achtest du beim Blocken?",
+    "Wohin schaust du beim Lösen, damit du gut weiterspielen kannst?"
+  ],
+  leichter: "Die Werfer werfen höher und direkt auf einen Spieler.",
+  schwerer: "Selbstangriff statt Wurf: aus dem Stand heisst lösen, aus dem Sprung heisst blocken.",
+  material: "Hütchen oder Leine für die Feldteilung, Bälle bei den Werfern.",
+  coach: "Entscheid früh treffen. Halbe Sachen (halb blocken, halb lösen) sofort ansprechen.",
+  q: "https://www.mobilesport.ch/volleyball/volleyball-trainingsformen-mit-dem-block-die-gegnerischen-angriffsoptionen-gezielt-einschraenken-blocke-oder-lauf/",
+  anp: "Original 2 gegen 2 im Beachfeld. Bei euch auf dem halben Hallenfeld, zwei Felder pro Netz. Mit 12 Spielern: 6 pro Feld, dann warten weniger.",
+  sk: { v: [-1.2, 18.8], el: [
+    ["l", 4.5, -0.3, 4.5, 18.3],
+    ["p", 2.2, 3, "G"], ["p", 3, 8.2, "G"], ["p", 3, 9.8, "X"], ["p", 2, 15, "X"],
+    ["a", "wurf", 3, 7.7, 1.4, 12.4, 0.6], ["a", "lauf", 3.1, 10.3, 3.6, 12.8, 0],
+    ["t", 2.25, 17.6, "Blocken oder lösen?"], ["t", 6.75, 13.5, "2. Feld"]
+  ]}
+},
+{
+  id: "sv-annahme-vs-abwehr", t: "Annahme gegen Verteidigung", p: "schwer", int: 2, min: [15, 20], sp: [8, 16], n: 1,
+  th: ["abwehr", "annahme", "angriff"],
+  kurz: "2 gegen 2 auf dem halben Feld. Ein Team schlägt immer auf und muss vielseitige Angriffe verteidigen.",
+  ziel: "Vielseitige Angriffe verteidigen: rechtzeitig stabil stehen und den Ball um jeden Preis hoch halten.",
+  ablauf: [
+    "Feld der Länge nach halbieren. Team 1 hat 4 Spieler, Team 2 zwei Duos (gelb und violett).",
+    "Team 1 schlägt immer auf. Jeder Ballwechsel wird ausgespielt.",
+    "Minisätze auf zwei Gewinnballwechsel: Team 1 gegen Duo gelb, dann gegen Duo violett.",
+    "Bei Team 1 rotieren nach jedem Ballwechsel die Spieler auf dem Feld und an der Linie.",
+    "Nach 6 Minisätzen wechseln die Rollen: Ein Duo von Team 2 wird Team 1."
+  ],
+  wertung: [
+    ["Big-Point", "Für den Gewinn eines Minisatzes. Jedes Team zählt seine Big-Points selbst."],
+    ["Big-Point direkt", "Team 2 trifft mit einem Angriffspunkt eine markierte Zone."]
+  ],
+  punkte: [
+    "Rechtzeitig auf die vorher abgemachte Grundposition, stillstehen, bereit sein.",
+    "Wer nicht blockt, verteidigt und rechnet damit, dass der Ball zu ihm kommt.",
+    "Den Ball um jeden Preis hoch im Spiel halten."
+  ],
+  fehler: [],
+  fr: [
+    "Wie und wann passt du deine Startposition Abwehr an?",
+    "Worauf achtest du vor der eigentlichen Abwehraktion?",
+    "Wie könnt ihr zu zweit einen möglichst grossen Bereich abdecken?"
+  ],
+  leichter: "Feld von Team 1 verkleinern.",
+  schwerer: "Freeball statt Aufschlag.",
+  material: "Hütchen für Feldteilung und Zonen (Ecken hinten, Mitte hinten, kurze Ecken am Netz).",
+  coach: "Vor jedem Angriff muss die Abwehr stehen. Wer noch läuft, verliert den Ball.",
+  q: "https://www.mobilesport.ch/volleyball/volleyball-trainingsformen-mit-erfolgreichem-defensivspiel-einen-gegenangriff-ermoeglichen-annahme-vs-verteidigung/",
+  anp: "Original 2 gegen 2 im Beachfeld mit Zonen im Sand. Bei euch auf dem halben Hallenfeld, Zonen mit Hütchen.",
+  sk: { v: [-1.2, 19.2], el: [
+    ["l", 4.5, -0.3, 4.5, 18.3],
+    ["z", 0, 16.6, 1.4, 1.4, ""], ["z", 1.55, 16.6, 1.4, 1.4, ""], ["z", 3.1, 16.6, 1.4, 1.4, ""], ["z", 0, 9, 1.3, 1.3, ""], ["z", 3.2, 9, 1.3, 1.3, ""],
+    ["p", 1.2, 4, "G"], ["p", 3.3, 4, "G"],
+    ["p", 2.25, 10, "X"], ["p", 1.2, 18.7, "S"],
+    ["a", "auf", 1.2, 18.2, 1.3, 4.5, 0.4], ["a", "ang", 1.5, 8.3, 0.7, 17.2, 0],
+    ["t", 2.6, 15.4, "Zonen = Big-Point"], ["t", 6.75, 13.5, "2. Feld"]
+  ]}
+},
+{
+  id: "sv-gewinner-bekommt-4", t: "Gewinner bekommt 4", p: "schwer", int: 3, min: [20, 25], sp: [12, 14], n: 1,
+  th: ["abwehr", "konter", "schwierig"],
+  kurz: "6 gegen 6. Wer den Aufschlag-Ballwechsel gewinnt, bekommt vier verschiedene Bälle: Freeball, Downball, Overpass, Bounce.",
+  ziel: "Den Ball hoch ins Haus verteidigen und daraus den Gegenangriff spielen.",
+  ablauf: [
+    "Team 1 startet in Rotation 1, Team 2 in Rotation 3.",
+    "Aufschlag Team 2 auf Team 1, der Ballwechsel wird ausgespielt.",
+    "Das Gewinnerteam bekommt danach vier Bälle, jeder wird ausgespielt: 1. Freeball, 2. Downball, 3. Overpass (geworfen), 4. Bounce.",
+    "Bounce: Der Ball springt einmal auf der eigenen Seite auf, dann bleiben noch zwei Kontakte.",
+    "Der Trainer gibt den Ball jeweils einem Spieler, der den Ball spielt. Oder der Trainer spielt die Bälle selbst.",
+    "Dann wieder von vorn, Aufschlag von Team 1 auf Team 2.",
+    "Rotation nach jedem Satz: 1, 4, 6, 3, 5, 2."
+  ],
+  wertung: [
+    ["Start 18:18", "Satz bis 25. Jeder Ballwechsel zählt."]
+  ],
+  punkte: [
+    "Eine gute Abwehr verwandelt den gegnerischen Angriff in den eigenen Angriff.",
+    "Rechtzeitig in einer stabilen, reaktionsbereiten Position stehen.",
+    "Alle, die nicht blocken, sind bereit für die Abwehr und rechnen mit dem Ball."
+  ],
+  fehler: [],
+  fr: [
+    "Wie organisiert ihr euch als Abwehrteam bei den vier Bällen?",
+    "Wie verteidigst du so, dass ein Angriff möglich bleibt?",
+    "Wie entscheidest du im Gegenangriff nach der Abwehr, ob du voll angreifst, platzierst oder sicher spielst?"
+  ],
+  leichter: "Das Gewinnerteam bekommt vier Downbälle.",
+  schwerer: "Das Gewinnerteam bekommt vier Freebälle.",
+  material: "Bälle beim Trainer an der Seitenlinie.",
+  coach: "Die vier Bälle ohne Pause nacheinander bringen.",
+  q: "https://www.mobilesport.ch/volleyball/volleyball-trainingsformen-mit-erfolgreichem-defensivspiel-einen-gegenangriff-ermoeglichen-gewinner-in-bekommt-4/",
+  anp: "Die letzte Coachingfrage nennt im Original die Ampel. Hier umschrieben als Entscheid voll angreifen, platzieren oder sicher.",
+  sk: { v: [-1.2, 18.8], el: [
+    ["p", 1.5, 3.5, "G"], ["p", 4.5, 4.2, "G"], ["p", 7.5, 3.5, "G"], ["p", 1.5, 7.8, "G"], ["p", 4.5, 7.8, "G"], ["p", 7.5, 7.8, "G"],
+    ["p", 1.5, 14.5, "A"], ["p", 4.5, 15.5, "L"], ["p", 7.5, 14.5, "A"], ["p", 1.5, 10.4, "D"], ["p", 4.5, 10.4, "M"], ["p", 7.5, 10.4, "Z"],
+    ["p", 9.9, 5, "T"], ["a", "wurf", 9.7, 5.5, 3, 13.5, 0],
+    ["t", 4.5, 17.6, "Freeball, Downball, Overpass, Bounce"]
+  ]}
+},
+{
+  id: "sv-service-down-down", t: "Aufschlag, Down, Down", p: "spiel", int: 3, min: [20, 25], sp: [12, 14], n: 1,
+  th: ["sideout", "konter", "abwehr"],
+  kurz: "6 gegen 6 mit drei Ballwechseln am Stück: Aufschlag, dann zwei Downbälle. Wer alle drei gewinnt, holt einen Big-Point.",
+  ziel: "Die Handlungskette im Ballwechsel effizient ausführen und die nächste Aktion früh vorbereiten.",
+  ablauf: [
+    "Beide Teams starten in Rotation 1. Alle Ballwechsel werden ausgespielt.",
+    "Aufschlag Team 1 auf Team 2.",
+    "Danach Downball vom Trainer auf Team 2, dann ein zweiter Downball auf Team 2.",
+    "Danach derselbe Ablauf auf der anderen Seite: Aufschlag Team 2 auf Team 1, zwei Downbälle auf Team 1.",
+    "Steht es nach zwei Ballwechseln 1:1, wird der dritte Ball nicht mehr gespielt.",
+    "Insgesamt 6 Minisätze. Rotation 1, 6 und 5 je zweimal."
+  ],
+  wertung: [
+    ["Big-Point", "Ein Team gewinnt alle drei Ballwechsel."],
+    ["Minisatz", "Zwei Big-Points."]
+  ],
+  punkte: [
+    "Jede Aktion der Handlungskette so früh wie möglich vorbereiten.",
+    "Von der Annahmeposition schnell in die Startposition Angriff.",
+    "Nach dem Block umdrehen und sofort vom Netz lösen."
+  ],
+  fehler: [],
+  fr: [
+    "Welche Handlungen machst du als Angreifer vom Anfang bis zum Ende des Ballwechsels?",
+    "Wie kannst du dich möglichst effizient verschieben?",
+    "Wie kannst du anlaufen, um möglichst explosiv abzuspringen?"
+  ],
+  leichter: "Aufschlag als Wurf.",
+  schwerer: "Der Trainer erschwert die Downbälle.",
+  material: "Bälle beim Trainer.",
+  coach: "Downbälle sofort nach dem Ballwechsel bringen, damit niemand stehen bleibt.",
+  q: "https://www.mobilesport.ch/volleyball/volleyball-trainingsformen-waehrend-des-ballwechsels-die-naechste-aktion-schnellstmoeglich-vorbereiten-service-down-down/",
+  anp: "Original im System 6-2. Bei euch im eigenen System, Rotationen nach Bedarf.",
+  sk: { v: [-1.2, 18.8], el: [
+    ["p", 1.5, 3.5, "G"], ["p", 4.5, 4.2, "G"], ["p", 7.5, 3.5, "G"], ["p", 1.5, 7.8, "G"], ["p", 4.5, 7.8, "G"], ["p", 7.5, 7.8, "G"],
+    ["p", 1.6, 14.4, "A"], ["p", 4.5, 15.4, "L"], ["p", 7.4, 14.4, "A"], ["p", 4.5, 10.8, "M"], ["p", 7.6, 11.4, "D"], ["p", 6.6, 10.2, "Z"],
+    ["p", 3, -0.6, "S"], ["p", 9.9, 6.5, "T"],
+    ["a", "auf", 3, -0.1, 1.6, 13.9, 0], ["a", "wurf", 9.7, 6.9, 2.2, 13.6, 0],
+    ["t", 4.5, 17.6, "1. Aufschlag  2. Down  3. Down"]
+  ]}
+},
+{
+  id: "sv-klaemmerlispiel", t: "Klämmerlispiel", p: "spiel", int: 2, min: [20, 25], sp: [12, 14], n: 1,
+  th: ["kopf", "eigenfehler", "sideout"],
+  kurz: "6 gegen 6. Eine Wäscheklammer am Netz zeigt den Stand. Wer zuerst am Ziel ist, muss den Sieg mit einem Sideout bestätigen.",
+  ziel: "Den letzten Ballwechsel schnell abhaken und sich auf den nächsten fokussieren.",
+  ablauf: [
+    "Zwischen den Ballwechseln: 1. als Team zusammenkommen, 2. sich beruhigen, 3. sich vorbereiten, 4. den nächsten Ballwechsel vorstellen.",
+    "Aufschlag Team 2 auf Team 1, ein Ballwechsel wird ausgespielt.",
+    "Danach Downball vom Trainer auf das Team, das den ersten Ballwechsel verloren hat. Dann wieder von vorn.",
+    "Eine Wäscheklammer hängt in der Netzmitte (Startlinie). Nach jedem Punkt schiebt ein Spieler des punktenden Teams die Klammer eine Masche weiter.",
+    "Team 1 spielt nach oben, Team 2 nach unten. Das Ziel liegt 2 Maschen über oder unter der Startlinie.",
+    "Am Ziel hat ein Team erst provisorisch gewonnen. Es muss den Sieg mit einem Punkt aus der Annahme bestätigen (Aufschlag vom Gegner).",
+    "Gelingt der Sideout, ist der Satz gewonnen. Sonst geht die Klammer zurück auf die Startlinie und der Satz beginnt neu.",
+    "Rotation nach jedem Satz."
+  ],
+  punkte: [
+    "Egal ob Punkt oder Fehler: Die nächste Aufgabe steht schon an.",
+    "Die kurze Zeit zwischen zwei Punkten nutzen: zuerst verarbeiten, dann fokussieren.",
+    "Gegenseitig unterstützen, besonders nach einem Fehler."
+  ],
+  fehler: [],
+  fr: [
+    "Was könnt ihr tun, um den letzten Ballwechsel schnell abzuschliessen?",
+    "Was hilft dir, dich auf den nächsten Ballwechsel zu konzentrieren?",
+    "Wie könnt ihr euch gegenseitig unterstützen?",
+    "Weshalb ist es wichtig, dass ihr euch gegenseitig unterstützt?"
+  ],
+  leichter: "Freeball statt Downball vom Trainer.",
+  schwerer: "Ziel 3 oder 4 Maschen von der Startlinie entfernt.",
+  material: "1 Wäscheklammer, Bälle beim Trainer.",
+  coach: "Auf die vier Schritte zwischen den Ballwechseln achten, nicht nur auf das Resultat.",
+  q: "https://www.mobilesport.ch/volleyball/volleyball-trainingsformen-den-abgeschlossenen-ballwechsel-mental-verarbeiten-und-sich-neu-fokussieren-klaemmerlispiel/",
+  anp: "Unverändert übernommen. Passt zu euren Fehlerserien.",
+  sk: { v: [-1.2, 18.8], el: [
+    ["p", 1.5, 3.5, "G"], ["p", 4.5, 4.2, "G"], ["p", 7.5, 3.5, "G"], ["p", 1.5, 7.6, "G"], ["p", 3.2, 7.6, "G"], ["p", 7.5, 7.6, "G"],
+    ["p", 1.6, 14.4, "A"], ["p", 4.5, 15.4, "L"], ["p", 7.4, 14.4, "A"], ["p", 3.2, 10.6, "M"], ["p", 7.6, 11.2, "D"], ["p", 6.6, 10.2, "Z"],
+    ["k", 5, 9], ["t", 5, 8.2, "Klammer"],
+    ["p", 3, -0.6, "S"], ["p", 9.9, 6.5, "T"],
+    ["a", "auf", 3, -0.1, 1.6, 13.9, 0],
+    ["t", 4.5, 17.6, "Klammer am Ziel? Sideout bestätigt"]
+  ]}
+},
+{
+  id: "sv-doppelangriff", t: "Doppelangriff", p: "schwer", int: 3, min: [15, 20], sp: [6, 12], n: 1,
+  th: ["angriff", "annahme", "block", "konter"],
+  kurz: "Ein Angreifer greift zweimal hintereinander an: einmal nach der Annahme, einmal nach Block und Abwehr.",
+  ziel: "Die Annahme gemeinsam organisieren und danach schnell in die Startposition Angriff kommen.",
+  ablauf: [
+    "Gruppen zu 6 Spielern.",
+    "1. Ball: Aufschlag auf den Angreifer oder den Mitspieler daneben. Annahme ins Haus, der Angreifer läuft sofort in die Startposition Angriff.",
+    "Zuspiel auf den Angreifer, Angriff. Danach geht der Angreifer in die Grundposition Block, die anderen zwei in die Grundposition Abwehr.",
+    "2. Ball: Ein Spieler auf der anderen Seite schlägt einen Selbstangriff auf den Abwehrspieler.",
+    "Der Angreifer blockt und löst sofort in die Startposition Angriff. Abwehr, Zuspiel, zweiter Angriff.",
+    "Nach den zwei Bällen kommt der nächste Angreifer. Nach 4 mal 2 Bällen wechseln die Duos die Aufgaben."
+  ],
+  punkte: [
+    "Eine klare Organisation: Jeder weiss, welche Rolle er hat.",
+    "Kurze Absprachen zwischen den Bällen.",
+    "In beiden Situationen so schnell wie möglich in die Startposition Angriff."
+  ],
+  fehler: [],
+  fr: [
+    "Was könnt ihr vor der Annahme tun, um die Chance auf eine gute Annahme zu erhöhen?",
+    "Welche Bewegungsabläufe helfen dir, in beiden Situationen aus einer guten Position anzugreifen?",
+    "Wie kommst du in beiden Situationen möglichst schnell in die Startposition Angriff, und warum ist das wichtig?"
+  ],
+  leichter: "Aufschlag als Wurf, Wurf statt Selbstangriff.",
+  schwerer: "Angriff von Position 2 statt Position 4.",
+  material: "Bälle beim Aufschläger und beim Selbstangreifer.",
+  coach: "Am Montag (1 Netz) wechseln die zwei Gruppen nach 8 Bällen. Am Mittwoch eine Gruppe pro Netz.",
+  q: "https://www.mobilesport.ch/volleyball/volleyball-trainingsformen-das-spiel-gemeinsam-organisieren-doppelangriff/",
+  anp: "Original mit Längsnetz. Bei euch am normalen Netz, am Mittwoch eine Gruppe pro Netz.",
+  sk: { v: [-1.2, 19.2], el: [
+    ["p", 1.5, -0.6, "S"], ["p", 1.8, 7, "G"],
+    ["p", 1.6, 14.6, "A"], ["p", 4, 15.2, "X"], ["p", 7.4, 16.2, "Z"], ["p", 1.2, 18.7, "A"],
+    ["a", "auf", 1.5, -0.1, 1.7, 14.1, 0.4], ["a", "lauf", 1.4, 14.1, 0.3, 11.6, 0.4],
+    ["a", "lauf", 7.4, 15.7, 6.5, 10.4, 0], ["a", "ang", 2.2, 7.4, 3.8, 14.6, 0],
+    ["t", 5.6, 6.8, "2. Ball: Selbstangriff"]
+  ]}
+},
+{
+  id: "sv-wash-around", t: "Wash-Game: Around the World", p: "spiel", int: 3, min: [20, 25], sp: [12, 14], n: 1,
+  th: ["sideout", "konter", "rotation"],
+  kurz: "6 gegen 6. Wer zwei Ballwechsel am Stück gewinnt (Aufschlag und Freeball), rotiert. Wer zuerst einmal ganz herum ist, gewinnt.",
+  ziel: "Das Spiel in Abwehr und Annahme gemeinsam organisieren.",
+  ablauf: [
+    "Der Trainer bestimmt die Startrotation.",
+    "Aufschlag Team 2 auf Team 1, der Ballwechsel wird ausgespielt.",
+    "Freeball vom Trainer auf das Team, das den ersten Ballwechsel gewonnen hat.",
+    "Danach Aufschlag Team 1 auf Team 2, dann Freeball auf das Team, das den letzten Ballwechsel gewonnen hat.",
+    "Wer zwei Ballwechsel am Stück gewinnt (Aufschlag und Freeball), darf rotieren. Bei 1:1 passiert nichts, es geht von vorn los.",
+    "Wer zuerst 6 Mal rotiert hat, gewinnt den Satz.",
+    "Neue Startrotation nach jedem Satz."
+  ],
+  wertung: [
+    ["Rotieren", "Zwei Ballwechsel am Stück gewonnen."],
+    ["Satz", "Als Erster 6 Mal rotiert."]
+  ],
+  punkte: [
+    "Eine klare Spielorganisation hilft, die Aufgaben zu lösen.",
+    "Jeder weiss, welche Rolle er in Annahme und Abwehr hat.",
+    "Kurze Absprachen zwischen den Ballwechseln."
+  ],
+  fehler: [],
+  fr: [
+    "Wie könnt ihr euch in der Annahme organisieren?",
+    "Wie könnt ihr Missverständnisse in der Abwehr vermeiden?"
+  ],
+  leichter: "Wurf statt Aufschlag und Freeball.",
+  schwerer: "Drei Ballwechsel: Aufschlag und je ein Downball pro Seite. Wer 2:1 gewinnt, bekommt einen Big-Point. Zwei Big-Points: rotieren. Bei 3:0 sofort rotieren.",
+  material: "Bälle beim Trainer.",
+  coach: "Ähnlich wie das Doppelpunkt-Spiel, aber mit Rotation als Belohnung. So kommt jede Rotation dran.",
+  q: "https://www.mobilesport.ch/volleyball/volleyball-trainingsformen-das-spiel-gemeinsam-organisieren-wash-game-around-the-world/",
+  anp: "Unverändert übernommen.",
+  sk: { v: [-1.2, 18.8], el: [
+    ["p", 1.5, 3.5, "G"], ["p", 4.5, 4.2, "G"], ["p", 7.5, 3.5, "G"], ["p", 1.5, 7.8, "G"], ["p", 4.5, 7.8, "G"], ["p", 7.5, 7.8, "G"],
+    ["p", 1.6, 14.4, "A"], ["p", 4.5, 15.4, "L"], ["p", 7.4, 14.4, "A"], ["p", 4.5, 10.8, "M"], ["p", 7.6, 11.4, "D"], ["p", 6.6, 10.2, "Z"],
+    ["p", 3, -0.6, "S"], ["p", 9.9, 6.5, "T"],
+    ["a", "auf", 3, -0.1, 1.6, 13.9, 0], ["a", "wurf", 9.7, 6.9, 2.2, 13.6, 0],
+    ["t", 4.5, 17.6, "2 am Stück = rotieren"]
+  ]}
+},
+{
+  id: "sv-speedgame", t: "Speedgame", p: "spiel", int: 3, min: [15, 20], sp: [6, 16], n: 1,
+  th: ["annahme", "aufschlag", "sideout"],
+  kurz: "2 gegen 2 auf dem halben Feld. Wer punktet, wechselt sein Duo aus und schlägt sofort auf.",
+  ziel: "Den ersten Ball hoch ins Haus spielen.",
+  ablauf: [
+    "Feld der Länge nach halbieren. Zwei Teams mit je 3 oder 4 Spielern, je 2 auf dem Feld.",
+    "Aufschlag auf Team 1, der Ballwechsel wird ausgespielt.",
+    "Punkt für Team 1: Das wartende Duo von Team 1 kommt rein und schlägt sofort auf. Team 2 bleibt drin, höchstens 3 Ballwechsel lang.",
+    "Punkt für Team 2: Dasselbe umgekehrt.",
+    "Hoher Rhythmus: Der nächste Aufschlag kommt sofort.",
+    "Nach jedem Satz innerhalb des Teams neue Duos bilden."
+  ],
+  punkte: [
+    "Ball möglichst früh treffen und aktiv aus einer stabilen Position spielen.",
+    "Lieber seitlich und stabil annehmen als frontal und in Bewegung.",
+    "Hoch ins Haus, damit der Partner alle Optionen hat."
+  ],
+  fehler: [],
+  fr: [
+    "Welches ist die ideale Startposition in der Annahme?",
+    "Wie gelingt die Annahme ins Haus?",
+    "Weshalb ist es so wichtig, ins Haus anzunehmen?"
+  ],
+  leichter: "Den zweiten Ballkontakt fangen und werfen.",
+  schwerer: "Aus der Annahme muss der zweite Kontakt ein Angriff sein.",
+  material: "Hütchen oder Leine für die Feldteilung.",
+  coach: "Mit 3 Spielern pro Team wechselt nach dem Punkt nur der Aufschläger aus.",
+  q: "https://www.mobilesport.ch/volleyball/volleyball-trainingsformen-mit-der-annahme-das-offensivspiel-bestmoeglich-einleiten-speedgame/",
+  anp: "Original 2 gegen 2 im Beachfeld mit Teams zu 4. Bei euch auf dem halben Hallenfeld, zwei Felder pro Netz, Teams zu 3 oder 4.",
+  sk: { v: [-1.2, 19.2], el: [
+    ["l", 4.5, -0.3, 4.5, 18.3],
+    ["p", 2.25, -0.6, "S"], ["p", 1.2, 4, "G"], ["p", 3.3, 4, "G"],
+    ["p", 1.2, 14, "X"], ["p", 3.3, 14, "X"], ["p", 1.2, 18.8, "X"], ["p", 3.3, 18.8, "X"],
+    ["a", "auf", 2.25, -0.1, 1.3, 13.5, 0.5], ["a", "pass", 1.3, 13.5, 2.4, 11, 0.4],
+    ["t", 6.75, 13.5, "2. Feld"]
+  ]}
+},
+{
+  id: "sv-jubel-3gegen3", t: "Jubelnd zum Sieg im 3 gegen 3", p: "spiel", int: 2, min: [12, 20], sp: [6, 12], n: 1,
+  th: ["kopf", "spass", "eigenfehler"],
+  kurz: "3 gegen 3 auf dem halben Feld. Ein Punkt zählt nur, wenn das ganze Team danach sein Jubelritual macht.",
+  ziel: "Als Team positive Energie auf dem Feld erzeugen.",
+  ablauf: [
+    "Feld der Länge nach halbieren, zwei Felder pro Netz. 2 Teams zu 3, einer steht hinten.",
+    "Jedes Team legt vorher ein kurzes Jubelritual fest.",
+    "Aufschlag auf das andere Team, Annahme, Zuspiel, Angriff. Der Ballwechsel wird ausgespielt.",
+    "Der nächste Aufschlag kommt von dort, wo der Ball liegt.",
+    "Der Punkt zählt nur, wenn alle Spieler des punktenden Teams zusammenkommen und ihr Jubelritual machen.",
+    "Zählen: 5 Linien zwischen Mittellinie und Grundlinie. Jedes Team schiebt seinen Zähler (zum Beispiel ein Hütchen) nach jedem Punkt eine Linie weiter. Wer zuerst die Grundlinie erreicht, gewinnt den Satz.",
+    "Zwei Gewinnsätze. Nach jeder Netzüberquerung auf der eigenen Seite rotieren. Nach dem Spiel neue Teams."
+  ],
+  wertung: [
+    ["+1 Linie", "Punkt mit Jubelritual."],
+    ["0", "Punkt ohne gemeinsames Jubelritual."]
+  ],
+  punkte: [
+    "Volleyball lebt von Emotionen: verbal und ohne Worte kommunizieren.",
+    "Gegenseitig anspornen und positiv bestärken.",
+    "Sich helfen, die Emotionen zu regulieren, auch nach einem Fehler."
+  ],
+  fehler: [],
+  fr: [
+    "Wie wollt ihr den Punkt feiern?",
+    "Wie erzielst du am ehesten einen Punkt?"
+  ],
+  leichter: "Nur zwei Kontakte: Annahme, dann fängt ein Mitspieler und schlägt den Ball aus dem Selbstzuspiel übers Netz.",
+  schwerer: "Normaler Aufschlag statt Wurf, Angriff nur mit Sprung.",
+  material: "Hütchen als Zähler, Hütchen oder Leine für die Feldteilung.",
+  coach: "Gut für den Anfang oder nach einem harten Block. Kurz halten.",
+  q: "https://www.mobilesport.ch/volleyball/volleyball-trainingsformen-als-team-positive-energie-erzeugen-jubelnd-zum-sieg-im-33/",
+  anp: "Original für Kinder mit Kids-Volley-Ball, Aufschlag als Wurf und gefangenem zweiten Ball. Bei euch mit normalem Ball und drei Kontakten (im Original die schwere Stufe). Die Kinderform steht unter Leichter.",
+  sk: { v: [-1.2, 18.8], el: [
+    ["l", 4.5, -0.3, 4.5, 18.3],
+    ["p", 2.25, 3.2, "G"], ["p", 1.2, 7.4, "G"], ["p", 3.3, 7.4, "G"],
+    ["p", 1.2, 10.8, "X"], ["p", 3.3, 10.8, "X"], ["p", 2.25, 14.6, "X"],
+    ["a", "auf", 2.25, 2.7, 2.2, 14.1, 0.6],
+    ["k", -0.8, 10.8], ["k", -0.8, 12.6], ["k", -0.8, 14.4], ["k", -0.8, 16.2], ["k", -0.8, 18],
+    ["t", 2.25, 17.6, "Zähler: 5 Linien"], ["t", 6.75, 13.5, "2. Feld"]
+  ]}
 }
 ];
 
